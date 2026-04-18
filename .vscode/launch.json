@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "PicthingServerApplication",
+            "request": "launch",
+            "mainClass": "com.jitbjony.picthing_server.PicthingServerApplication",
+            "projectName": "picthing-server"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-PicthngServerApplication<picthng-server>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.jitbjony.picthng_server.PicthngServerApplication",
+            "projectName": "picthng-server",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
