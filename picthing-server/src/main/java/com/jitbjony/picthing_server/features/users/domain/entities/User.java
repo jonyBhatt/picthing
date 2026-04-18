@@ -5,7 +5,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
 
-import com.jitbjony.picthing_server.image.domain.entities.Image;
+import com.jitbjony.picthing_server.features.image.domain.entities.Image;
 
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;

@@ -1,4 +1,4 @@
-package com.jitbjony.picthing_server.image.domain.entities;
+package com.jitbjony.picthing_server.features.image.domain.entities;
 
 import java.util.ArrayList;
 import java.util.List;
